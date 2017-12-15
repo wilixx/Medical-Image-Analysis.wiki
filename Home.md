@@ -20,7 +20,7 @@ http://www.dicomstandard.org/
 
 If you just want to know how to open it. There are a lot of tools for you. I recommande you to use the Agnosco DICOM viewer. And if you like more a alternative, then there is one more for you namely Radiant. Here is the link for you to download it.
 http://www.e-dicom.com/
-http://www.radiant.com/
+http://www.radiant.net/
 
 **3.Learn the basic of deep learning.**
  ...
