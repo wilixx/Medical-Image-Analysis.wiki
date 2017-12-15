@@ -9,13 +9,13 @@ http://www.cancerimagingarchive.net/
 
 OK! You shall follow the instructions from the site above. But you are much more likely to get confused by its complex steps. Let me tell you more.
 
-step 1:Browser to the site with the link above;
+step 1: Browser to the site with the link above;
 
-step 2:Select the data set you wanted. Click it and you will get the detail about it.
+step 2: Select the data set you wanted. Click it and you will get the detail about it.
 
-step 3：scroll down and down you will catch a Button "download" and a "search" to the right.
+step 3：Scroll down and down you will catch a Button "download" and a "search" to the right.
 
-step 4:Don't click the "download" not only because it requires you have the newest java platform on you machine, but also crash your disks if you have no much space. It is horrible to download a 120 G files by one click without warning! So please go to the "search"!
+step 4: Don't click the "download" not only because it requires you have the newest java platform on you machine, but also crash your disks if you have no much space. It is horrible to download a 120 G files by one click without warning! So please go to the "search"!
 
 step 5: On the search page you can select the items as you like and add it to your "basket" as it called the name. Then go to the manage your cart, oh no, "basket"!
 step 6: Download the TCIA download tool above the page and install it. Then click another button to download. (This time its just a .tcia file which contains the names of the items you selected.)
