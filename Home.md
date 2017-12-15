@@ -3,6 +3,7 @@ Let me show you how to do the research step by step.
 
 **1.Get the data set from a public sources.**
 If you can not find anything else, you may as well reach to this site as I do. Here is the link.
+
 http://www.cancerimagingarchive.net/
 
 OK! You shall follow the instructions from the site above. But you are much more likely to get confused by its complex steps. Let me tell you more.
@@ -17,9 +18,11 @@ Good luck for you.
 
 **2.How to open the medical images with the file type of DICOM(.dcm)**
 If you want to know about the DICOM standard, please go the this website for the details. Here is the link.
+
 http://www.dicomstandard.org/
 
 If you just want to know how to open it. There are a lot of tools for you. I recommande you to use the Agnosco DICOM viewer. And if you like more a alternative, then there is one more for you namely Radiant. Here is the link for you to download it.
+
 http://www.e-dicom.com/
 http://www.radiant.org/
 
